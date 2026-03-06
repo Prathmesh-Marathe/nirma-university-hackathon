@@ -1,0 +1,44 @@
+{
+  "name": "Vancouver",
+  "version": "2024",
+  "typography": {
+    "font": "Times New Roman",
+    "size": 12,
+    "line_spacing": 2.0,
+    "margins_inches": 1.0
+  },
+  "abstract": {
+    "max_words": 250,
+    "label": "Abstract",
+    "label_bold": false,
+    "label_centered": false,
+    "no_indent": false,
+    "keywords_prefix": "Keywords:"
+  },
+  "headings": {
+    "level1": {"bold": true, "centered": false, "case": "upper", "italic": false},
+    "level2": {"bold": true, "centered": false, "case": "title", "italic": false},
+    "level3": {"bold": false, "centered": false, "case": "title", "italic": true}
+  },
+  "citations": {
+    "style": "numeric",
+    "format": "({number})",
+    "et_al_threshold": 6,
+    "et_al_suffix": "et al.",
+    "multiple_separator": ","
+  },
+  "references": {
+    "hanging_indent": false,
+    "alphabetical": false,
+    "label": "References",
+    "label_bold": false,
+    "label_centered": false,
+    "journal_article": "{authors}. {title}. {journal}. {year};{volume}({issue}):{pages}."
+  },
+  "title_page": {
+    "title_centered": false,
+    "title_bold": true,
+    "author_centered": false,
+    "institution_centered": false
+  }
+}

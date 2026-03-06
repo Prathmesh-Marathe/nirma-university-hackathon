@@ -1,0 +1,59 @@
+{
+  "name": "Custom Journal",
+  "version": "2024",
+  "typography": {
+    "font": "Times New Roman",
+    "size": 12,
+    "line_spacing": 2.0,
+    "margins_inches": 1.0
+  },
+  "abstract": {
+    "max_words": 250,
+    "label": "Abstract",
+    "label_bold": true,
+    "label_centered": true,
+    "no_indent": true,
+    "keywords_prefix": "Keywords:"
+  },
+  "headings": {
+    "level1": {
+      "bold": true,
+      "centered": true,
+      "case": "title",
+      "italic": false
+    },
+    "level2": {
+      "bold": true,
+      "centered": false,
+      "case": "title",
+      "italic": false
+    },
+    "level3": {
+      "bold": true,
+      "centered": false,
+      "case": "title",
+      "italic": true
+    }
+  },
+  "citations": {
+    "style": "author-date",
+    "format": "({author}, {year})",
+    "et_al_threshold": 3,
+    "et_al_suffix": "et al.",
+    "multiple_separator": "; "
+  },
+  "references": {
+    "hanging_indent": true,
+    "alphabetical": true,
+    "label": "References",
+    "label_bold": true,
+    "label_centered": true,
+    "journal_article": "{authors} ({year}). {title}. {journal}, {volume}({issue}), {pages}. {doi}"
+  },
+  "title_page": {
+    "title_centered": true,
+    "title_bold": true,
+    "author_centered": true,
+    "institution_centered": true
+  }
+}

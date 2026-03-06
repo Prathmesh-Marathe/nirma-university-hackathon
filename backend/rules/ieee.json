@@ -1,0 +1,44 @@
+{
+  "name": "IEEE",
+  "version": "2024",
+  "typography": {
+    "font": "Times New Roman",
+    "size": 10,
+    "line_spacing": 1.0,
+    "margins_inches": 0.75
+  },
+  "abstract": {
+    "max_words": 250,
+    "label": "Abstract",
+    "label_bold": true,
+    "label_centered": false,
+    "no_indent": true,
+    "keywords_prefix": "Index Terms:"
+  },
+  "headings": {
+    "level1": {"bold": false, "centered": true, "case": "upper", "italic": false},
+    "level2": {"bold": true, "centered": false, "case": "title", "italic": false},
+    "level3": {"bold": false, "centered": false, "case": "title", "italic": true}
+  },
+  "citations": {
+    "style": "numeric",
+    "format": "[{number}]",
+    "et_al_threshold": 6,
+    "et_al_suffix": "et al.",
+    "multiple_separator": ", "
+  },
+  "references": {
+    "hanging_indent": false,
+    "alphabetical": false,
+    "label": "References",
+    "label_bold": false,
+    "label_centered": true,
+    "journal_article": "{authors}, \"{title},\" {journal}, vol. {volume}, no. {issue}, pp. {pages}, {year}."
+  },
+  "title_page": {
+    "title_centered": true,
+    "title_bold": false,
+    "author_centered": true,
+    "institution_centered": true
+  }
+}
